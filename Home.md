@@ -2,6 +2,6 @@
 
 2. [Creating a menu](https://github.com/BrightenedDay/ComputerCraft-GUI/wiki/Creating-a-menu-and-starting-the-gui)
 
-3. [Managing menus]()
+3. [Managing menus](https://github.com/BrightenedDay/ComputerCraft-GUI/wiki/Managing-multiple-menus)
 
 4. [Creatings gui elements]()
