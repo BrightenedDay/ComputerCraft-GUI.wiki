@@ -1,4 +1,4 @@
-1. [Installation](https://github.com/BrightenedDay/ComputerCraft-GUI/tree/master?tab=readme-ov-file#installation)
+1. [Installation](https://github.com/BrightenedDay/ComputerCraft-GUI/wiki/Installation)
 
 2. [Creating a menu](https://github.com/BrightenedDay/ComputerCraft-GUI/wiki/Creating-a-menu-and-starting-the-gui)
 
