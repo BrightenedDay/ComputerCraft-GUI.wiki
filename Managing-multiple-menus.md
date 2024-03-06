@@ -1,6 +1,6 @@
 This gui script supports multiple menus with different gui elements in each.
 
-This is how create multiple menus:
+This is how create you create multiple menus:
 ```lua
 local gui = require("gui")
 
