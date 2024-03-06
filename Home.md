@@ -1,4 +1,4 @@
-1. [Installation]()
+1. [Installation](https://github.com/BrightenedDay/ComputerCraft-GUI/tree/master?tab=readme-ov-file#installation)
 
 2. [Creating a menu]()
 
