@@ -4,4 +4,6 @@
 
 3. [Managing menus](https://github.com/BrightenedDay/ComputerCraft-GUI/wiki/Managing-multiple-menus)
 
-4. [Creatings gui elements]()
+4. [Creatings gui elements](https://github.com/BrightenedDay/ComputerCraft-GUI/wiki/Creating-gui-elements)
+
+5. [Creating buttons that do something](https://github.com/BrightenedDay/ComputerCraft-GUI/wiki/Creating-gui-elements)
