@@ -26,4 +26,4 @@ end
 -- Start gui using parallel.waitForAll()
 parallel.waitForAll(gui.start, myFunction)
 ```
-But in most cases, you'll probably wont use it.
+But in most cases, you'll probably not use it.
