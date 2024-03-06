@@ -1,6 +1,6 @@
 To create a gui element, you need a menu.
 
-You can create a different gui elements like buttons and labels.
+You can create different gui elements like buttons and labels.
 Here are the different gui elements you can make:
 
 # Gui Elements
