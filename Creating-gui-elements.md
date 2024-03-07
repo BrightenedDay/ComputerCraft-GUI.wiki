@@ -16,9 +16,7 @@ Buttons
 -- Create a button
 local myButton = gui.createButton(menuId, text[string], backgroundColor[color], pressedBackgroundColor[color], function[functionId], hasBorder[boolean], Position x[number], Position Y[number])
 -- functionId is explained in another page.
-```
 
-```lua
 -- Create a button with custom text color (otherwise is default color [black])
 local myButtonWithColor = gui.createButtonTxtCol(menuId, text[string], textColor[color], backgroundColor[color], pressedBackgroundColor[color], function[functionId], hasBorder[boolean], Position x[number], Position Y[number])
 ```
@@ -27,9 +25,7 @@ Panels
 ```lua
 -- Create a panel
 local myPanel = gui.createPanel(menuId, backgroundColor[color], Start Position x[number], Start Position Y[number], End Position x[number], End Position Y[number])
-```
 
-```lua
 -- Create a panel from a position and expand it from the center
 local myPanelFromCenter = gui.createPanelFromCenter(menuId, backgroundColor[color], Position x[number], Position Y[number], Left[number], Right[number], Up[number], Down[number])
 ```
